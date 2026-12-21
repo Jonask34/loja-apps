@@ -1,0 +1,36 @@
+{
+  "store_version": 2,
+  "store_apk": "https://raw.githubusercontent.com/Jonask34/loja-apps/main/loja.apk",
+  "store_apk_alt": [
+    "https://cdn.jsdelivr.net/gh/Jonask34/loja-apps@main/loja.apk",
+    "https://archive.org/download/loja-jonas-lista/loja.apk"
+  ],
+  "endpoints": [
+    "https://raw.githubusercontent.com/Jonask34/loja-apps/main/lista.json",
+    "https://cdn.jsdelivr.net/gh/Jonask34/loja-apps@main/lista.json",
+    "https://archive.org/download/loja-jonas-lista/lista.json",
+    "https://archive.org/download/loja-jonas-reserva/lista.json"
+  ],
+  "apps": [
+    {
+      "name": "Panda",
+      "icon": "https://archive.org/download/loja-jonas-lista/panda.png",
+      "apk": "https://github.com/Jonask34/loja-apps/releases/download/apps-v1/panda.apk",
+      "apk_alt": [
+        "https://archive.org/download/apps-panda/panda.apk"
+      ],
+      "pkg": "com.p2pcenter.panda",
+      "version": "11.2.2"
+    },
+    {
+      "name": "P2P",
+      "icon": "https://archive.org/download/loja-jonas-lista/p2p.png",
+      "apk": "https://github.com/Jonask34/loja-apps/releases/download/apps-v1/p2p.apk",
+      "apk_alt": [
+        "https://archive.org/download/apps-p2p/p2p.apk"
+      ],
+      "pkg": "com.olefun.bin",
+      "version": "1.0"
+    }
+  ]
+}
