@@ -1,10 +1,9 @@
 {
-  "store_version": 2,
-  "store_apk": "https://raw.githubusercontent.com/Jonask34/loja-apps/main/loja.apk",
+  "store_version": 4,
+  "store_apk": "https://raw.githubusercontent.com/Jonask34/loja-apps/main/loja13.apk",
   "store_apk_alt": [
-    "https://cdn.jsdelivr.net/gh/Jonask34/loja-apps@main/loja.apk",
-    "https://archive.org/download/loja-jonas-lista/loja.apk"
-  ],
+    "https://cdn.jsdelivr.net/gh/Jonask34/loja-apps@main/loja13.apk"
+  ],    
   "endpoints": [
     "https://raw.githubusercontent.com/Jonask34/loja-apps/main/lista.json",
     "https://cdn.jsdelivr.net/gh/Jonask34/loja-apps@main/lista.json",
