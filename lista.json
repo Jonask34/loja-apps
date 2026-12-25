@@ -39,6 +39,14 @@
       "apk_alt": [],
       "pkg": "com.ibostore.meplayerib4k",
       "version": "230.2"
+    },
+    {
+      "name": "SmartTube",
+      "icon": "https://raw.githubusercontent.com/Jonask34/loja-apps/main/smarttube.png",
+      "apk": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_universal.apk",
+      "apk_alt": [],
+      "pkg": "org.smarttube.stable",
+      "version": "32.99"
     }
   ]
 }
