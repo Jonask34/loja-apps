@@ -31,6 +31,14 @@
       ],
       "pkg": "com.olefun.bin",
       "version": "1.0"
+    },
+    {
+      "name": "IBO Player",
+      "icon": "https://raw.githubusercontent.com/Jonask34/loja-apps/main/ibo.png",
+      "apk": "http://ibodesk.com/iboupdate.apk",
+      "apk_alt": [],
+      "pkg": "com.ibostore.meplayerib4k",
+      "version": "230.2"
     }
   ]
 }
